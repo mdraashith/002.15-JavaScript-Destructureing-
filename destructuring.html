@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let student={
+            stdname:"Mohamed Raashith",
+            age:20,
+            dept:"bsc,Computer Science",
+            address:{
+                street:"Nidur",
+                district:"Mayiladuthurai",
+            }
+        };
+
+        let {stdname,age,dept,address:{street,district}}=student
+        console.log(stdname);
+        console.log(age);
+        console.log(dept);
+        console.log(street);
+        console.log(district);
+
+    </script>
+</body>
+</html>
